@@ -37,3 +37,12 @@ next-env.d.ts
 out/
 .env
 build
+
+# IDE / agent configs
+.agent/
+.agents/
+.claude/
+.cursor/
+.gemini/
+.trae/
+.windsurf/

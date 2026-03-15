@@ -9,6 +9,7 @@ import {
 } from "../../types/constants";
 import { Main } from "./MyComp/Main";
 import { NextLogo } from "./MyComp/NextLogo";
+import { TalkRevPromo } from "./TalkRevPromo/TalkRevPromo";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -32,6 +33,14 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{
           outProgress: 0,
         }}
+      />
+      <Composition
+        id="TalkRevPromo"
+        component={TalkRevPromo}
+        durationInFrames={450}
+        fps={30}
+        width={1280}
+        height={720}
       />
     </>
   );
